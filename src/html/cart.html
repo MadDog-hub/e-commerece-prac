@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Monark</title>
+    <link rel="stylesheet" href="../output.css">
+</head>
+<body class="bg-[#0A0A0A] min-h-screen">
+    <div class="max-w-6xl mx-auto py-10 px-4">
+        <h1 class="text-3xl sm:text-4xl font-bold text-white mb-8">Your Cart</h1>
+        <div class="flex flex-col md:flex-row gap-8">
+            <!-- Cart Items -->
+            <div class="flex-1 bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-xl font-semibold mb-4 text-gray-800">Items</h2>
+                <div class="space-y-6 jsCartItems">
+                    
+                </div>
+            </div>
+            <!-- Cart Summary -->
+            <div class="w-full md:w-80 bg-white rounded-lg shadow-md p-6 h-fit">
+                <h2 class="text-xl font-semibold mb-4 text-gray-800">Summary</h2>
+                <div class="flex justify-between mb-2 jsTotalShipFee">
+                </div>
+                <div class="flex justify-between mb-6 JsTotalAndSp">
+
+                </div>
+                <a href="checkout.html">
+                <button class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">Checkout</button>
+                </a>
+            </div>
+        </div>
+        <div class="mt-10 text-center">
+            <a href="index.html" class="text-blue-500 hover:underline">&larr; Continue Shopping</a>
+        </div>
+    </div>
+</body>
+    <script type="module" src="../js/main.js"></script>
+</html>

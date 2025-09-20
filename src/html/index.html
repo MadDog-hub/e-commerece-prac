@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../output.css">
+    <title>E-commerce</title>
+</head>
+
+<body>
+    <div class="min-h-screen flex flex-col bg-[#0A0A0A]">
+        <div class="w-full py-4 px-2 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-3xl sm:text-5xl font-extrabold tracking-wide text-[#1F2937] uppercase">MONARK</div>
+            <div class="flex flex-col sm:flex-row items-center gap-2 w-full sm:w-auto">
+                
+                <div class="w-full sm:w-80">
+                    <div class="flex items-center border focus-within:border-indigo-500 transition duration-300 pr-3 gap-2 bg-white border-gray-500/30 h-[46px] rounded-[5px] overflow-hidden">
+                        <input type="text" placeholder="Search for products" class="w-full h-full pl-4 outline-none placeholder-gray-500 text-sm" />
+                        <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="22" height="22" viewBox="0 0 30 30" fill="#6B7280">
+                            <path d="M 13 3 C 7.4889971 3 3 7.4889971 3 13 C 3 18.511003 7.4889971 23 13 23 C 15.396508 23 17.597385 22.148986 19.322266 20.736328 L 25.292969 26.707031 A 1.0001 1.0001 0 1 0 26.707031 25.292969 L 20.736328 19.322266 C 22.148986 17.597385 23 15.396508 23 13 C 23 7.4889971 18.511003 3 13 3 z M 13 5 C 17.430123 5 21 8.5698774 21 13 C 21 17.430123 17.430123 21 13 21 C 8.5698774 21 5 17.430123 5 13 C 5 8.5698774 8.5698774 5 13 5 z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <a href="cart.html">
+                <div class="relative group flex items-center">
+                    <button class="p-2 rounded-full hover:bg-gray-200 transition relative" aria-label="View your cart">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-7 h-7 text-gray-700">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.272 1.017m0 0L6.6 7.607m-1.505-2.755h13.635c.889 0 1.542.86 1.334 1.725l-1.347 5.386a2.25 2.25 0 01-2.183 1.725H8.25m-1.65 0l-.272 1.017m0 0A1.125 1.125 0 007.5 17.25h9.75a1.125 1.125 0 001.072-.803l3.375-13.5A1.125 1.125 0 0020.25 2.25H6.6m0 0L5.25 3m0 0L4.5 5.25" />
+                        </svg>
+                        <span class="absolute -top-2 -right-2 bg-blue-600 text-white text-xs rounded-full px-1.5 py-0.5 hidden">0</span>
+                    </button>
+                    <span class="absolute left-1/2 -translate-x-1/2 top-12 opacity-0 group-hover:opacity-100 pointer-events-none bg-black text-white text-xs rounded px-2 py-1 transition whitespace-nowrap z-10">View your cart</span>
+                </div>
+                </a>
+                <a href="loginPage.html"><button class="px-6 py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300 w-full sm:w-auto">Login</button></a>
+            </div>
+        </div>
+        <div class="flex flex-col items-center justify-center text-center px-4 mt-10 sm:mt-20 space-y-6">
+            <a href="addProduct.html"><button id="addProductBtn" class="flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-full transition duration-300 mb-6">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                </svg>
+                Add a Product
+            </button> </a>
+            <h1 class="text-2xl sm:text-4xl md:text-6xl font-bold uppercase tracking-wide text-white">Discipline Wears the Crown</h1>
+            <p class="max-w-3xl text-gray-300 text-base sm:text-lg md:text-xl">Monark embodies discipline and excellence, creating premium apparel for those who strive to be at their best. Our crown symbol represents the achievement that comes through dedication and commitment.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 p-4 sm:p-10 bg-[#0A0A0A] w-full justify-center max-w-5xl mx-auto jsProducts jsProducsContainer">
+            
+                <div class="flex flex-col bg-white rounded-lg overflow-hidden shadow-md js-product " data-id="shirt1">
+                    <div class="h-56 sm:h-56 bg-gray-200 flex items-center justify-center">
+                        <img src="https://lh3.googleusercontent.com/d/16IEpvVr1LNYyF1ttVfkanlsaKKIXIRA0=w600-h600" alt="Classic White Shirt" class="object-contain h-full w-full js-img" />
+                    </div>
+                    <div class="p-4 flex flex-col justify-between h-40">
+                        <h3 class="text-base sm:text-lg font-semibold text-gray-800 js-name">Classic White Shirt</h3>
+                        <p class="text-gray-600 text-sm js-price">999</p>
+                       <button class="mt-2 bg-black text-white py-2 rounded hover:bg-gray-800 transition js-add-btn">add to cart</button>
+                    </div>
+                </div>
+                <div class="flex flex-col bg-white rounded-lg overflow-hidden shadow-md js-product " data-id="shirt2">
+                    <div class="h-56 sm:h-56 bg-gray-200 flex items-center justify-center">
+                        <img src="https://i.pinimg.com/1200x/3c/ce/e9/3ccee9be76f302d130c0ac27e9242a7c.jpg" alt="Monark Black Tee" class="object-contain h-full w-full js-img" />
+                    </div>
+                    <div class="p-4 flex flex-col justify-between h-40">
+                        <h3 class="text-base sm:text-lg font-semibold text-gray-800 js-name">Monark Black Tee</h3>
+                        <p class="text-gray-600 text-sm js-price">899</p>
+                       <button class="mt-2 bg-black text-white py-2 rounded hover:bg-gray-800 transition js-add-btn">add to cart</button>
+                    </div>
+                </div>
+                <div class="flex flex-col bg-white rounded-lg overflow-hidden shadow-md js-product" data-id="shirt3">
+                    <div class="h-56 sm:h-56 bg-gray-200 flex items-center justify-center">
+                        <img src="https://i.pinimg.com/1200x/8d/44/76/8d4476aad26ec7d36e2ee28be27edd82.jpg" alt="Premium Cotton Shirt" class="object-contain h-full w-full js-img" />
+                    </div>
+                    <div class="p-4 flex flex-col justify-between h-40">
+                        <h3 class="text-base sm:text-lg font-semibold text-gray-800 js-name">Premium Cotton Shirt</h3>
+                        <p class="text-gray-600 text-sm js-price">799</p>
+                       <button class="mt-2 bg-black text-white py-2 rounded hover:bg-gray-800 transition js-add-btn">add to cart</button>
+                    </div>
+                </div>
+            </div>
+
+
+            
+        </div>
+    
+    </div>
+    <script type="module" src="../js/main.js"></script>
+</body>
+
+</html>
